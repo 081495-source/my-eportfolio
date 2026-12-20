@@ -27,3 +27,10 @@
 .project-evidence-note{font-size:11px;color:#8fa7bf;margin:15px 0 0}
 @media(max-width:900px){.project-gallery{grid-template-columns:1fr 1fr}.project-shot img{height:360px}}
 @media(max-width:600px){.project-evidence{padding:16px}.project-gallery{grid-template-columns:1fr}.project-shot img{height:430px}}
+
+.project-gallery-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){.project-gallery-2{grid-template-columns:1fr}}
+
+.project-gallery-landscape .project-shot img{height:230px}
+@media(max-width:900px){.project-gallery-landscape .project-shot img{height:260px}}
+@media(max-width:600px){.project-gallery-landscape .project-shot img{height:220px}}
