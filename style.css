@@ -11,3 +11,19 @@
 @media(max-width:900px){.site-header{align-items:flex-start;flex-direction:column;gap:10px}.site-header nav{justify-content:flex-start}.hero{grid-template-columns:1fr;gap:35px;padding-top:75px;padding-bottom:75px}.hero-panel{max-width:560px}.two-col,.selected-layout{grid-template-columns:1fr;gap:30px}.career-grid,.future-grid{grid-template-columns:1fr 1fr}.evidence-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.site-header nav{gap:10px 14px}.site-header nav a{font-size:10px}.hero{padding-left:22px;padding-right:22px}.section{padding:65px 22px}.career-grid,.future-grid,.evidence-grid{grid-template-columns:1fr}.cert-box{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:5px}.timeline-item:before{left:4px;top:25px}.timeline-content{padding-left:22px}.timeline-content:before{left:-1px}.site-footer{grid-template-columns:1fr}.site-footer p{grid-column:auto}}
 @media print{.site-header{position:static}.hero{min-height:0}.button{display:none}.section{break-inside:avoid}.dark-section{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.project-evidence{max-width:var(--max);margin:0 auto 42px;padding:25px;background:#0d1d30;border:1px solid var(--line);border-radius:9px}
+.project-evidence-heading{margin-bottom:22px}
+.project-evidence-heading .eyebrow{color:var(--cyan);margin-bottom:7px}
+.project-evidence-heading h3{font-size:23px;margin:0 0 8px}
+.project-evidence-intro{font-size:13px;color:#a9bbcf;max-width:760px;margin:0}
+.project-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.project-shot{margin:0;background:#071321;border:1px solid #263c53;border-radius:7px;overflow:hidden}
+.project-shot img{display:block;width:100%;height:390px;object-fit:contain;background:#050b13}
+.project-shot figcaption{padding:14px}
+.project-shot figcaption strong,.project-shot figcaption span{display:block}
+.project-shot figcaption strong{font-size:14px;color:#f1f6fc;margin-bottom:6px}
+.project-shot figcaption span{font-size:11px;line-height:1.6;color:#a9bbcf}
+.project-evidence-note{font-size:11px;color:#8fa7bf;margin:15px 0 0}
+@media(max-width:900px){.project-gallery{grid-template-columns:1fr 1fr}.project-shot img{height:360px}}
+@media(max-width:600px){.project-evidence{padding:16px}.project-gallery{grid-template-columns:1fr}.project-shot img{height:430px}}

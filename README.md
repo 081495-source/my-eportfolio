@@ -26,3 +26,6 @@ Open `index.html` in a browser. Keep `style.css` in the same folder.
 - Test every link and check the website on mobile and desktop.
 
 GitHub Pages publishes repository content publicly when the repository and Pages site are public. Do not upload passwords, private student information, API keys, confidential coursework, or personal documents that should not be public.
+
+
+Project screenshots are stored in the `assets/` folder. Keep this folder alongside `index.html` when publishing with GitHub Pages.
